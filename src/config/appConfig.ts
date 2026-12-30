@@ -52,8 +52,8 @@ export const APP_CONFIG: AppReleaseConfig = {
   logoSrc: '/assets/aistudio/Gemini_Generated_Image_e68b013cc6407165_6e215733.png',
   emblemSrc: '/assets/aistudio/51d3c8d4-5f22-4563-9672-bfc3a1fd88d8-cutout_19f4546c.png',
 
-  // رابط التحميل المباشر الحقيقي لملف APK (تم التحقق منه: 200 OK - attachment TAHADI.apk - 57.2 MB)
-  apkUrl: 'https://github.com/minou000/tahadi_web/releases/download/v1.0.0/TAHADI.apk',
+  // مسار التحميل المباشر عبر دالة البث في Vercel (نفس نطاق الموقع)
+  apkUrl: '/api/download',
   apkFileName: 'TAHADI.apk',
 
   // حدّث هذه البيانات لتطابق ملف APK الحقيقي عند وضعه:

@@ -64,8 +64,6 @@ export function Header() {
           <a
             href={APP_CONFIG.apkUrl}
             download={APP_CONFIG.apkFileName}
-            target="_top"
-            rel="noopener noreferrer"
             className="hidden shrink-0 items-center gap-2 whitespace-nowrap rounded-lg bg-[#0E6E6E] px-4 py-2 text-sm font-bold text-white transition-colors duration-150 hover:bg-[#0A5656] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0E6E6E] sm:inline-flex"
           >
             <Download className="h-4 w-4" aria-hidden="true" />
@@ -105,8 +103,6 @@ export function Header() {
               <a
                 href={APP_CONFIG.apkUrl}
                 download={APP_CONFIG.apkFileName}
-                target="_top"
-                rel="noopener noreferrer"
                 className="flex min-h-[44px] w-full items-center justify-center gap-2 rounded-lg bg-[#0E6E6E] px-4 text-sm font-bold text-white transition-colors hover:bg-[#0A5656]"
               >
                 <Download className="h-4 w-4" aria-hidden="true" />

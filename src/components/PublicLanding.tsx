@@ -92,8 +92,6 @@ export function PublicLanding() {
                 <a
                   href={APP_CONFIG.apkUrl}
                   download={APP_CONFIG.apkFileName}
-                  target="_top"
-                  rel="noopener noreferrer"
                   className="inline-flex min-h-[58px] w-full items-center justify-center gap-3 whitespace-nowrap rounded-xl bg-[#0E6E6E] px-8 py-3.5 text-lg font-bold text-white shadow-[0_14px_30px_-12px_rgba(14,110,110,0.62)] transition-all duration-150 hover:-translate-y-0.5 hover:bg-[#0A5656] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0E6E6E] active:translate-y-0 sm:w-auto"
                 >
                   <Download className="h-5 w-5" aria-hidden="true" />
@@ -291,8 +289,6 @@ export function PublicLanding() {
           <a
             href={APP_CONFIG.apkUrl}
             download={APP_CONFIG.apkFileName}
-            target="_top"
-            rel="noopener noreferrer"
             className="mt-8 inline-flex min-h-[56px] items-center justify-center gap-3 whitespace-nowrap rounded-xl bg-[#0E6E6E] px-9 py-3.5 text-lg font-bold text-white shadow-[0_14px_30px_-12px_rgba(14,110,110,0.55)] transition-all duration-150 hover:-translate-y-0.5 hover:bg-[#0A5656] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0E6E6E] active:translate-y-0"
           >
             <Download className="h-5 w-5" aria-hidden="true" />
