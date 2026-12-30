@@ -1,0 +1,6 @@
+{
+  "name": "منصة تحدي الحي",
+  "description": "المنصة الرسمية لتحميل تطبيق تحدي الحي التعليمي بصيغة APK ومتابعة آخر التحديثات.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

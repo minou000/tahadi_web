@@ -1,0 +1,85 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cairo", system-ui, sans-serif;
+  --font-sans: "Tajawal", system-ui, sans-serif;
+  --color-ink: #0d243a;
+  --color-ink-muted: #465868;
+  --color-canvas: #faf9f6;
+  --color-surface: #ffffff;
+  --color-line: #e5e1d8;
+  --color-teal: #0e6e6e;
+  --color-teal-dark: #0a5656;
+  --color-gold: #c4922a;
+  --color-terracotta: #b84f2a;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  .font-display {
+    font-family: var(--font-display);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-delay: 0ms !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+.zellige-backdrop {
+  background-image: url("/assets/aistudio/background_83ec6d77.jpeg");
+  background-size: 460px auto;
+  background-repeat: repeat;
+  background-position: top center;
+}
+
+@keyframes enter-soft {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-enter {
+  animation: enter-soft 0.45s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-enter-delay {
+  animation: enter-soft 0.55s cubic-bezier(0.16, 1, 0.3, 1) 0.08s both;
+}
+
+@keyframes float-gentle {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-4px);
+  }
+}
+
+.animate-float-gentle {
+  animation: float-gentle 5s ease-in-out infinite;
+}
