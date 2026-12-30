@@ -53,7 +53,7 @@ export const APP_CONFIG: AppReleaseConfig = {
   emblemSrc: '/assets/aistudio/51d3c8d4-5f22-4563-9672-bfc3a1fd88d8-cutout_19f4546c.png',
 
   // رابط التحميل المباشر لملف APK على GitHub Releases
-  apkUrl: 'https://github.com/minou000/tahadi_web/releases/download/v1.0.0/TAHADI.apk',
+  apkUrl: 'https://github.com/minou000/tahadi-website/releases/download/v1.0.0/TAHADI.apk',
   apkFileName: 'TAHADI.apk',
 
   // حدّث هذه البيانات لتطابق ملف APK الحقيقي عند وضعه:
